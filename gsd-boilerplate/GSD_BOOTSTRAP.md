@@ -1,31 +1,32 @@
-# GSD Bootstrap Prompt
+# GSD Bootstrap Prompt (gsd-new-project)
 
-Use this prompt verbatim when initializing a new project with gsd-new-project.
-
-Do NOT paraphrase.
-Do NOT simplify.
-Do NOT omit steps.
+Copy/paste this prompt verbatim when starting a new project.
+The user should only replace:
+- <PROJECT_FOLDER_NAME>
 
 ---
 
-## Copy & Paste into GSD
-
 ```text
-We are initializing a new project.
+We are creating a new project folder named "<PROJECT_FOLDER_NAME>".
 
-This project is based on an existing, pre-configured boilerplate.
-All core technical decisions have already been made.
+You have permission to run shell commands and write files.
 
-Authoritative repository:
-- <GITLAB_REPO_URL>
+Use the GitLab boilerplate repository as the ONLY base:
+- https://gitlab.com/JordanAbram1997/gsd-template/-/tree/main/gsd-boilerplate?ref_type=heads
 
-Instructions:
-1. Load the repository as the project base
-2. Read INIT.md and STACK.md fully
-3. Treat the existing setup as authoritative
-4. Do NOT ask which tech stack to use
-5. Do NOT suggest alternative frameworks or tools
-6. Enter discussion mode only
-7. Do NOT generate application code yet
+Required actions (in order):
+1) git clone the boilerplate into "./<PROJECT_FOLDER_NAME>"
+2) Verify the clone succeeded by checking these exist in the new folder:
+   - package.json
+   - pnpm-lock.yaml
+   - next.config.* (js/mjs/ts)
+   - tailwind.config.* (js/ts)
+   - app/
+3) Run "pnpm install" inside the new folder
+4) Stop and enter discussion mode (do not implement features yet)
 
-All technical decisions are locked unless explicitly overridden.
+Constraints:
+- Do NOT ask which tech stack to use
+- Do NOT suggest alternatives
+- Do NOT add packages during initialization
+- If you cannot clone or write files, say so explicitly and stop

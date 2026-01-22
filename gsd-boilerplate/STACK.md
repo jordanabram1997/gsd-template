@@ -1,87 +1,36 @@
-# Standard Tech Stack – SaaS Boilerplate
+# STACK – Fixed Tech Stack (Boilerplate)
 
 ## Authority
-This file defines the standard, pre-approved tech stack.
-
-This stack has already been selected.
-It is non-negotiable during project initialization.
-
-Do NOT ask which stack to use.
-Do NOT suggest alternatives.
+This stack is pre-approved and locked.
+Do not ask which stack to use. Do not propose alternatives.
 
 ---
 
 ## Runtime & Tooling
-- Node.js: 20.x (LTS)
-- Package Manager: pnpm
+- Node.js: 20.x
+- Package manager: pnpm
 - Language: TypeScript (strict)
 
 ---
 
-## Frontend
+## App
 - Framework: Next.js (App Router)
-- Rendering: Server-first
-- Client Components: Only when required
-- Routing: App Router only
-
----
-
-## Backend
-- Backend Pattern: Next.js Server Actions
-- API Routes: Avoid unless explicitly justified
-- Background Jobs: Not included by default
-
----
-
-## Database
-- Database: PostgreSQL
-- ORM: Drizzle ORM
-- Migrations: Drizzle Kit
-- Naming:
-  - Database: snake_case
-  - Code: camelCase
-
----
-
-## Authentication
-- Auth Provider: <DEFINE YOUR DEFAULT>
-- Session Strategy: <DEFINE>
-- Multi-tenant aware by default
+- Approach: server-first
+- Backend pattern: Server Actions (preferred)
 
 ---
 
 ## Styling
 - Tailwind CSS
-- No UI component library by default
-- Headless components allowed if necessary
 
 ---
 
-## Testing (Optional)
-- Unit Testing: Vitest
-- E2E Testing: Playwright
-
-Testing is enabled only if required by the project.
+## Data (if included in boilerplate)
+- PostgreSQL
+- Drizzle ORM + Drizzle migrations
 
 ---
 
-## Explicit Non-Choices
-The following technologies are NOT part of the standard stack
-and should not be suggested unless explicitly approved:
-
-- Prisma
-- MongoDB
-- Firebase
-- Supabase
-- tRPC
-- Experimental React frameworks
-
----
-
-## Change Policy
-Changes to this stack must be:
-- Intentional
-- Documented
-- Reviewed
-
-This file should change infrequently.
+## Constraints
+- No swapping frameworks/ORMs/databases during initialization
+- New packages may only be added after discussion AND only when required by an agreed feature

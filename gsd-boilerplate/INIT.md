@@ -1,115 +1,55 @@
-# Project Initialization – SaaS Boilerplate
+# INIT – New Project Initialization (Boilerplate)
 
 ## Authority
-This file defines how projects are initialized using this boilerplate.
+This repository is the authoritative boilerplate.
+During initialization, the stack is fixed and must not be debated.
 
-When initializing a project:
-- This file MUST be read first
-- All defaults MUST be assumed
-- No setup-related questions should be asked
-- No code should be generated until discussion is complete
+## What “Initialize” means
+Initialization is complete only when:
+1) The boilerplate has been cloned into a new folder
+2) Required files exist (see Verification)
+3) Dependencies install successfully (pnpm)
+4) The project is ready for discussion (no feature code yet)
 
-This file is authoritative.
-
----
-
-## Purpose
-This repository is a pre-configured SaaS boilerplate.
-
-All core technical decisions (frameworks, tooling, stack) are already made
-and should not be revisited during project initialization.
-
-This file defines:
-- What “initialized” means
-- The initialization flow
-- When discussion is allowed
+Reading docs alone is NOT initialization.
 
 ---
 
-## Definition of “Initialized”
-A project is considered initialized when:
-
-1. The boilerplate repository is loaded
-2. Dependencies can be installed successfully
-3. Environment variables exist
-4. The application runs locally
-5. The database connection succeeds (if applicable)
-
-If these conditions are not met, the project is NOT initialized.
+## Initialization Flow (Required)
+1) Clone the boilerplate into the user-provided project folder name
+2) Verify the clone (see below)
+3) Install dependencies
+4) Enter discussion mode (no feature implementation yet)
 
 ---
 
-## Source Boilerplate
-- Canonical Repository: <GITLAB_REPO_URL>
-- Branch: main
+## Verification (Required)
+After cloning, confirm these exist:
+- package.json
+- pnpm-lock.yaml
+- next.config.* (js/mjs/ts)
+- tailwind.config.* (js/ts)
+- app/ directory
 
-This repository already contains:
-- A working Next.js application
-- Tailwind CSS configuration
-- Dependency configuration
-- Tooling configuration
-
-This repository IS the stack.
+If any are missing, initialization has failed.
 
 ---
 
-## Tech Stack
-The mandatory tech stack is defined in `STACK.md`.
-
-During initialization:
-- `STACK.md` MUST be read
-- No alternatives may be suggested
-- No stack decisions may be revisited
-
-The stack is not a discussion topic.
-
----
-
-## Environment Configuration
-Required environment variables (minimum):
-
-- DATABASE_URL
-- AUTH_SECRET
-- NEXT_PUBLIC_APP_URL
-
-An example `.env.example` or `.env.local` file exists in the repository.
-
----
-
-## Local Development
-Standard commands:
-
-- Install dependencies:
-  `pnpm install`
-
-- Start development server:
-  `pnpm dev`
-
-- Build:
-  `pnpm build`
-
-No custom commands unless explicitly documented.
+## Constraints During Initialization
+- Do NOT ask which tech stack to use
+- Do NOT suggest alternative tools/frameworks
+- Do NOT add new packages
+- Do NOT write application features
+- Only cloning + dependency install + verification is allowed
 
 ---
 
 ## Discussion Phase
-After initialization, discussion may begin.
-
-Discussion topics include:
+After initialization, discuss:
 - Product domain
 - Target users
-- Core features
+- Core entities
 - Constraints
 - Explicit non-goals
 
-Application code MUST NOT be generated until discussion is complete.
-
----
-
-## Change Policy
-Changes to this boilerplate must be:
-- Intentional
-- Reviewed
-- Rare
-
-This file should change infrequently.
+Only after discussion is complete may feature code be generated.
